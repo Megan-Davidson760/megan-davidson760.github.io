@@ -42,8 +42,9 @@ Service & Affiliations
 ======
 * Founder & Chair, ECR PRISON network (Early Career Prison Researchers and International Scholars Organised Network)
 * Member, Carceral Geography Working Group, Royal Geographical Society (with IBG)
+* Associate Fellow (Postgraduate), Royal Geographical Society (with IBG) (2026-present)
 * Graduate Student Reviewer, Canadian Journal of Undergraduate Research
-* Department of Criminology TA Rep, University of Manchester (2026-27)
+* Teaching Assistant Rep, Department of Criminology, University of Manchester (2026-present)
 
 Publications & Talks
 ======
