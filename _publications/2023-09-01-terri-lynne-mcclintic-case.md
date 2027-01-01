@@ -1,6 +1,7 @@
 ---
 title: "Psychological explanations: The Terri-Lynne McClintic case"
 collection: publications
+category: articles
 permalink: /publication/2023-09-01-terri-lynne-mcclintic-case
 date: 2023-09-01
 venue: 'CJUR, 7(3), 6–10'

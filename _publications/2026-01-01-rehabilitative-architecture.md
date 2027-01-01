@@ -1,6 +1,7 @@
 ---
 title: "Rehabilitative architecture: A bar-less future or invisible barrier cemented?"
 collection: publications
+category: articles
 permalink: /publication/2026-01-01-rehabilitative-architecture
 date: 2026-01-01
 venue: 'The Canadian Criminal Justice Association Justice Report, 40(4)'

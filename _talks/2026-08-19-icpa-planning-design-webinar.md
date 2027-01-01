@@ -1,7 +1,7 @@
 ---
 title: "ICPA Planning and Design Network Webinar: Creating Better Environments Through Small, Purposeful Design Changes"
 collection: talks
-type: "Invited webinar talk"
+type: "Invited talk"
 permalink: /talks/2026-08-19-icpa-planning-design-webinar
 venue: "International Corrections and Prisons Association"
 date: 2026-08-19

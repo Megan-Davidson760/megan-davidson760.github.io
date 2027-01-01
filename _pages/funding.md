@@ -1,13 +1,14 @@
 ---
 layout: archive
-title: "Funding"
+title: "Funding and awards"
+description: "Doctoral funding, scholarships and conference awards received by Megan Davidson, University of Manchester."
 permalink: /funding/
 author_profile: true
 ---
 
 {% include base_path %}
 
-A full record of funding, scholarships, and awards received throughout my academic career.
+Competitive awards, scholarships and conference funding that have supported my research and training, from undergraduate study to my PhD.
 
 ## University of Manchester — PhD
 

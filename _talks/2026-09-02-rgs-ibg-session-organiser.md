@@ -1,7 +1,7 @@
 ---
 title: "Repoliticising Inequality: Organised Abandonment, Carceral Violence and Actively Working Towards Abolition (3-part session series)"
 collection: talks
-type: "Session Co-Organiser"
+type: "Session organiser"
 permalink: /talks/2026-09-02-rgs-ibg-session-organiser
 venue: "Royal Geographical Society (with IBG) Annual International Conference"
 date: 2026-09-02

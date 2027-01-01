@@ -3,34 +3,25 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+description: "Publications by Megan Davidson on prisons, correctional design and criminal justice: book chapter, articles and theses."
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-<p>Count: {{ site.publications | size }}</p>
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
+{% if site.author.googlescholar %}
+  <div class="wordwrap">You can also find my work on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</div>
 {% endif %}
 
-
-
+{% assign groups = "chapters|Book chapters,articles|Articles and professional publications,theses|Theses" | split: "," %}
+{% for g in groups %}
+  {% assign parts = g | split: "|" %}
+  {% assign shown = false %}
+  {% for post in site.publications reversed %}
+    {% if post.category != parts[0] %}{% continue %}{% endif %}
+    {% unless shown %}
+      <h2>{{ parts[1] }}</h2><hr />
+      {% assign shown = true %}
+    {% endunless %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endfor %}

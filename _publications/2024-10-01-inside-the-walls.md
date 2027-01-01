@@ -1,6 +1,7 @@
 ---
 title: "Inside the walls: Situational crime prevention and its theoretical application to the Canadian correctional system"
 collection: publications
+category: articles
 permalink: /publication/2024-10-01-inside-the-walls
 date: 2024-10-01
 venue: 'The Canadian Criminal Justice Association Justice Report, 39(4)'

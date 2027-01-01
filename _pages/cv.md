@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+description: "Curriculum vitae of Megan Davidson: education, experience, awards and service."
 permalink: /cv/
 author_profile: true
 redirect_from:

@@ -1,7 +1,7 @@
 ---
 title: "On the Wings of Change"
 collection: talks
-type: "Poster presentation"
+type: "Poster"
 permalink: /talks/2023-04-04-on-the-wings-of-change
 venue: "Mount Royal University Research and Scholarship Days"
 date: 2023-04-04

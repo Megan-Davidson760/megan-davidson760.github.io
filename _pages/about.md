@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "About me"
-excerpt: "About me"
+excerpt: "Megan Davidson is a PhD researcher in Criminology at the University of Manchester studying how prison greenspace and design affect women's self-harm and wellbeing."
 author_profile: true
 redirect_from:
   - /about/
